@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reed-field.com/sitemap.xml
